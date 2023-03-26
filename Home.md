@@ -4,6 +4,6 @@ The goal being to ...
 
 ## Contents
 1. [Hardware list](https://hardware.list)
-2. [System Diagram](https://matapos/wiki/System-Diagram)
+2. [System Diagram](https://github.com/fatherofcamels/matapos/wiki/System-Diagram)
 3. [Requirements]()
 
