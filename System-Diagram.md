@@ -1,7 +1,9 @@
 # System Diagram
 
 ***
+
 ### Sequence Diagram
+
 ```mermaid
 sequenceDiagram
     actor User
@@ -20,6 +22,3 @@ sequenceDiagram
     deactivate Loadcell
     deactivate DB 
 ```
-
-
-
