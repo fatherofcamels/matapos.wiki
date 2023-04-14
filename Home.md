@@ -1,7 +1,7 @@
 # Welcome to the matapos wiki!
 
 Matapos is a project started as part of a school project.
-The goal being to ...
+The goal being to create a low-cost Point-of-Sale sysytem for use in developing countries.
 
 ## Contents
 
